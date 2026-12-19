@@ -28,12 +28,12 @@
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
-| T-19 | Definir la navegación del Slime pequeño. | Se define cómo el Slime elige y sigue su ruta desde el spawn hasta el portal. Ya están aprobados su movimiento de tile en tile sin diagonales, su velocidad de 1 tile cada 2 segundos y la búsqueda automática de una ruta alternativa cuando un muro bloquee el camino. | Haciendo |
 
 ## Hecho
 
 | ID | Tarea | Resultado |
 |---|---|---|
+| T-19 | Definir la navegación del Slime pequeño. | El Slime sigue el camino más corto disponible hacia el portal en la cuadrícula, sin diagonales. Si un muro u otro obstáculo bloquea la ruta, busca automáticamente el camino alternativo más corto. Velocidad aprobada: 1 tile cada 2 segundos. |
 | T-13 | Definir el comportamiento de ballestas y armas. | Se aprueba orientación fija, corredor recto de un tile de ancho, alcance de 7 tiles, selección del mob más cercano a la ballesta, 7 puntos de daño por disparo y cadencia de un disparo cada 3 segundos. |
 | T-18 | Definir la vida del Slime pequeño inicial. | Slime pequeño inicial con 35 puntos de vida; necesita 5 impactos de la ballesta aprobada para ser eliminado. |
 | D-01 | Revisar el estado inicial del repositorio y los recursos disponibles. | Repositorio ElFast-dev/Mob-Factory confirmado vacío, rama principal main; no se encontró un motor ni código existente. |
