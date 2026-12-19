@@ -18,7 +18,7 @@
 | T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las primeras islas, sin mostrar las que siguen bloqueadas. | Por hacer |
 | T-13 | Definir el comportamiento de ballestas y armas. | Se especifica detección automática por rango de visión, disparo en línea recta de la ballesta, alcance en tiles y condición para iniciar y detener el ataque. | Por hacer |
 | T-14 | Diseñar el sistema de energía de maná. | Se especifica generación de maná al absorber almas dentro del área de un generador, conexión entre postes, radio de cobertura para alimentar máquinas, integración de baterías y consumo de dispositivos. | Por hacer |
-| T-15 | Definir las reglas de construcción por tiles. | Se documentan las dimensiones de elementos básicos de 1 × 1 celda, tamaños multibloque para estructuras grandes, orientación/rotación, validación de todas las celdas ocupadas y cuadrícula visible solo al construir. | Por hacer |
+
 | T-16 | Diseñar controles e interfaz táctil. | Se define cómo mover la cámara, seleccionar objetos, construir y gestionar la interfaz en Android. | Por hacer |
 | T-17 | Definir las reglas de trampas y obstáculos. | Se define cómo se activan las trampas, cómo afectan a los mobs los obstáculos y cómo encajan con su recorrido. | Por hacer |
 
@@ -26,7 +26,8 @@
 
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
-| T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles. | Haciendo |
+| T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
+| T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
 
 ## Hecho
 
