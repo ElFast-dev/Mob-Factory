@@ -16,17 +16,17 @@
 | T-10 | Definir las reglas de daño y derrota del portal. | Se deciden la vida inicial del portal, el daño por mob y el comportamiento exacto al llegar a cero. | Por hacer |
 | T-11 | Definir el primer flujo de producción. | Se documenta un recurso inicial, una receta sencilla, el consumo de maná y cómo una máquina fabrica un objeto vendible para probar la venta automática. | Por hacer |
 | T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las primeras islas, sin mostrar las que siguen bloqueadas. | Por hacer |
-| T-13 | Diseñar las reglas de ballestas, trampas y obstáculos. | Se define cómo funciona cada defensa, cómo interactúa con los mobs y sus reglas principales de colocación. | Por hacer |
-| T-14 | Diseñar el sistema de energía de maná. | Se define cómo se obtiene, almacena, distribuye y consume el maná, y qué sucede cuando falta energía. | Por hacer |
+| T-13 | Definir el comportamiento de ballestas y armas. | Se especifica detección automática por rango de visión, disparo en línea recta de la ballesta, alcance en tiles y condición para iniciar y detener el ataque. | Por hacer |
+| T-14 | Diseñar el sistema de energía de maná. | Se especifica generación de maná al absorber almas dentro del área de un generador, distribución mediante postes, almacenamiento en baterías y consumo de máquinas. | Por hacer |
 | T-15 | Definir las reglas de construcción por tiles. | Se documenta la ocupación de celdas, rotación y colocación, y la cuadrícula de 1 × 1 m aparece solo al construir. | Por hacer |
 | T-16 | Diseñar controles e interfaz táctil. | Se define cómo mover la cámara, seleccionar objetos, construir y gestionar la interfaz en Android. | Por hacer |
+| T-17 | Definir las reglas de trampas y obstáculos. | Se define cómo se activan las trampas, cómo afectan a los mobs los obstáculos y cómo encajan con su recorrido. | Por hacer |
 
 ## Haciendo
 
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles. | Haciendo |
-| T-03 | Cerrar el bucle principal de juego. | Queda documentada y aprobada la secuencia desde el spawn, defensa y drop hasta logística, fabricación con maná, venta y expansión. Faltan detalles de balance y operación de cada sistema. | Haciendo |
 
 ## Hecho
 
@@ -36,6 +36,7 @@
 | D-02 | Crear el documento inicial de visión. | docs/GAME_VISION.md creado y verificado en GitHub. |
 | D-03 | Crear la lista inicial de tareas. | docs/TASKS.md creado y verificado en GitHub. |
 | T-01 | Definir la experiencia principal del jugador. | Visión definida: automatización + tower defense en islas flotantes, con portal, mobs, logística de ítems, fabricación, venta y expansión. |
+| T-03 | Definir el bucle principal del juego. | Queda aprobada la secuencia de spawn, defensa automática, drops y almas, generación/distribución de maná, transporte de objetos, fabricación, venta y expansión. Los parámetros y balances se controlan en tareas específicas. |
 | T-09 | Elegir las familias principales de defensa. | El director aprobó ballestas, trampas y obstáculos como los tres tipos de defensa del juego. |
 
 ## Reglas de mantenimiento
