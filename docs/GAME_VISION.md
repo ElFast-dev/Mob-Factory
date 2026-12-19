@@ -108,10 +108,12 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 
 ### Distribución y almacenamiento
 
-- Los **postes de maná** permiten distribuir/transmitir maná a través de la isla, de forma análoga a una red eléctrica.
-- Las **baterías de maná** almacenan energía para utilizarla después.
+- La distribución utiliza un **sistema combinado**: los postes de maná deben formar una red conectada y, además, cada poste proporciona un área de cobertura desde la que puede suministrar energía a máquinas y dispositivos cercanos.
+- Los postes conectados transmiten el maná desde los generadores y las baterías hacia el resto de la red.
+- Para recibir energía, una máquina debe estar dentro del área de cobertura de un poste conectado a la red.
+- Las **baterías de maná** almacenan energía para utilizarla después y se integran en la red para cargar o suministrar maná.
 - Las máquinas y otros dispositivos que necesiten energía deben recibir maná para funcionar.
-- La topología de conexión, alcance de los postes, capacidad de baterías, pérdidas y reglas de prioridad todavía están pendientes.
+- El alcance de conexión entre postes, el radio de cobertura de cada poste, la capacidad de baterías, las pérdidas y las reglas de prioridad todavía están pendientes.
 
 ### Consumo
 
@@ -186,7 +188,9 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Los objetos vendibles solo se fabrican en la isla, no manualmente.
 - El maná es la energía del juego, equivalente a la electricidad en la vida real.
 - Un generador absorbe las almas de mobs eliminados dentro de su área de efecto y las convierte en maná.
-- Los postes distribuyen/transmiten maná y las baterías lo almacenan.
+- Los postes forman una red conectada y cada uno tiene un área de cobertura para suministrar maná a máquinas cercanas.
+- Una máquina debe estar dentro del área de cobertura de un poste conectado a la red para recibir energía.
+- Las baterías almacenan maná y se integran en la red para cargar o suministrar energía.
 - Las máquinas consumen maná para funcionar.
 - El combate de las armas es automático y depende de sus rangos de visión.
 - Las ballestas disparan en línea recta durante un alcance medido en tiles, y atacan mientras el mob permanezca a la vista.
@@ -200,7 +204,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Valores de vida del portal y daño de los mobs.
 - Cantidades y reglas exactas de drops.
 - Balance del generador: área, maná por alma y producción.
-- Red de maná: alcance y conexión de postes, almacenamiento de baterías y reglas de distribución.
+- Red de maná: alcance de conexión entre postes, radio de cobertura, almacenamiento de baterías, pérdidas y reglas de distribución.
 - Consumo de maná de máquinas y comportamiento sin energía.
 - Alcance, daño, cadencia, orientación y selección de objetivos de las ballestas.
 - Funcionamiento y balance de trampas y obstáculos.
@@ -221,3 +225,4 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se define fantasía medieval con maná, Android, 2.5D cenital, pixel art y tiles de 1 × 1 metro visibles durante la construcción. |
 | 2026-12-19 | Se define el maná como red de energía: almas de mobs eliminados convertidas por generadores dentro de su área de efecto, distribución con postes y almacenamiento con baterías. |
 | 2026-12-19 | Se aprueba el combate automático por rangos de visión; las ballestas disparan en línea recta y mantienen el ataque mientras el mob siga a la vista. |
+| 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
