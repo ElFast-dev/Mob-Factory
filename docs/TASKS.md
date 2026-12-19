@@ -15,7 +15,7 @@
 | T-08 | Realizar la primera prueba personal. | El director puede ejecutar el prototipo en Android, probar los controles y registrar observaciones y errores reproducibles. | Por hacer |
 | T-10 | Definir las reglas de daño y derrota del portal. | Se deciden la vida inicial del portal, el daño por mob y el comportamiento exacto al llegar a cero. | Por hacer |
 | T-11 | Definir el primer flujo de producción. | Se documenta un recurso inicial, una receta sencilla, el consumo de maná y cómo una máquina fabrica un objeto vendible para probar la venta automática. | Por hacer |
-| T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las primeras islas, sin mostrar las que siguen bloqueadas. | Por hacer |
+| T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las islas de 16 × 16 tiles mediante puentes, manteniendo ocultas las no compradas y permitiendo separar zonas de combate y producción. | Por hacer |
 
 | T-14 | Diseñar el sistema de energía de maná. | Se especifica generación de maná al absorber almas dentro del área de un generador, conexión entre postes, radio de cobertura para alimentar máquinas, integración de baterías y consumo de dispositivos. | Por hacer |
 
@@ -27,7 +27,7 @@
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
-| T-13 | Definir el comportamiento de ballestas y armas. | Están aprobados el corredor recto de un tile de ancho, la orientación fija hasta que el jugador mueva la ballesta y la selección automática del mob más cercano dentro del corredor. Faltan el alcance exacto, daño y cadencia. | Haciendo |
+| T-13 | Definir el comportamiento de ballestas y armas. | Están aprobados el corredor recto de un tile de ancho, la orientación fija hasta que el jugador mueva la ballesta y la selección automática del mob más cercano dentro del corredor. Faltan el alcance exacto —a definir considerando islas de 16 × 16 tiles—, daño y cadencia. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
 
 ## Hecho
