@@ -144,10 +144,14 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 
 ## 9. Construcción por tiles y presentación
 
-- Las construcciones se colocan sobre una cuadrícula lógica de tiles de **1 × 1 metro**.
+- Todo el mundo utiliza una cuadrícula uniforme de celdas base de **1 × 1 metro**.
+- La mayoría de los elementos básicos ocupan exactamente **una celda (1 × 1)**. Ejemplos: cintas transportadoras, muros y ballestas.
+- Algunas estructuras grandes utilizan un sistema **multibloque**: su tamaño se define en unidades de cuadrícula y ocupan varias celdas contiguas. Ejemplos de dimensiones posibles: **2 × 2**, **3 × 3** y **2 × 4** celdas.
+- Las fábricas complejas, los puentes y ciertos generadores son ejemplos de estructuras que pueden tener tamaños multibloque definidos.
+- El tamaño de cada estructura será explícito para que el sistema de construcción pueda reservar y validar todas las celdas que ocupa. Las dimensiones finales de cada edificio se definirán en su diseño correspondiente.
 - La cuadrícula no debe estar visible permanentemente durante el juego normal. Se muestra como ayuda visual al construir o colocar objetos, por ejemplo cintas transportadoras.
 - El juego está pensado para Android, con presentación 2.5D, vista cenital y pixel art.
-- Los controles e interfaz táctil todavía están por diseñar.
+- Los controles e interfaz táctil, la orientación de estructuras multibloque y las reglas exactas de colocación todavía están por diseñar.
 
 ## 10. Enfoque del primer prototipo
 
@@ -177,7 +181,8 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Ambientación de fantasía medieval con magia y maná.
 - Plataforma Android.
 - Presentación 2.5D, vista cenital y pixel art.
-- Cuadrícula lógica de tiles de 1 × 1 metro, visible al construir o colocar elementos.
+- Cuadrícula uniforme de celdas base de 1 × 1 metro, visible al construir o colocar elementos.
+- La mayoría de los elementos básicos ocupan una celda; ciertas estructuras grandes usan tamaños multibloque definidos en unidades de cuadrícula, por ejemplo 2 × 2, 3 × 3 o 2 × 4 celdas.
 - Mundo compuesto por islas flotantes.
 - La isla inicial tiene un spawn de mobs y un portal en esquinas distintas.
 - Los mobs intentan llegar al portal; cada entrada daña su vida y llegar a cero derrota al jugador.
@@ -211,7 +216,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Controles táctiles e interfaz para Android.
 - Máquinas, recetas y cadenas de producción.
 - Inventario y reglas de transferencia de objetos.
-- Reglas completas de construcción y ocupación de tiles.
+- Dimensiones específicas de cada estructura multibloque, orientación, rotación y reglas de colocación/validación de celdas.
 - Precios, orden y condiciones de compra de islas.
 - Motor, lenguaje y arquitectura técnica.
 
@@ -226,4 +231,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se define el maná como red de energía: almas de mobs eliminados convertidas por generadores dentro de su área de efecto, distribución con postes y almacenamiento con baterías. |
 | 2026-12-19 | Se aprueba el combate automático por rangos de visión; las ballestas disparan en línea recta y mantienen el ataque mientras el mob siga a la vista. |
 | 2026-12-19 | Se aprueba la distribución de maná combinada: postes conectados entre sí y con un radio de cobertura para alimentar máquinas cercanas. |
+| 2026-12-19 | Se define la construcción sobre una cuadrícula uniforme de 1 × 1 metro: elementos básicos de una celda y estructuras grandes con tamaños multibloque definidos en unidades de cuadrícula. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
