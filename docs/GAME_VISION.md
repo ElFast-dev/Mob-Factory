@@ -130,16 +130,16 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 - Cuando un mob entra en la visión de un arma, esta comienza a disparar automáticamente.
 - El arma continúa atacando mientras el objetivo permanezca dentro de su visión; deja de disparar si el mob sale de ella o es eliminado.
 - Cada ballesta tiene una **orientación fija que se elige al colocarla**.
+- Una vez colocada, la ballesta no gira, no cambia automáticamente de dirección ni busca otros tiles: mantiene su orientación y corredor de visión hasta que el jugador la mueva o la vuelva a colocar.
 - La ballesta vigila un **corredor de visión recto hacia delante**, en la dirección elegida, con un alcance expresado en tiles.
 - Cuando un mob entra en ese corredor y está dentro del alcance, la ballesta lo detecta y dispara automáticamente.
 - La ballesta continúa atacando mientras el mob permanezca dentro del corredor y del alcance; deja de disparar cuando el mob sale de la zona de visión o es eliminado.
-- El alcance exacto, el ancho del corredor, el daño, la cadencia y las reglas de selección de objetivos todavía están pendientes de definir.
+- Si hay varios mobs dentro del corredor y alcance, la ballesta selecciona como objetivo al **mob más cercano a la propia ballesta**.
+- El alcance exacto, el ancho del corredor, el daño y la cadencia todavía están pendientes de definir.
 
 ### Pendiente de diseño
 
-- Si las ballestas pueden rotarse al colocarlas y cómo se determina su dirección de disparo.
-- Alcance exacto, daño, cadencia, proyectiles y posibles prioridades de objetivo.
-- Si las ballestas disparan a cualquier mob en su línea de visión o siguen una regla de selección concreta.
+- Alcance exacto, ancho del corredor, daño, cadencia y comportamiento de los proyectiles.
 - Cómo funcionan las trampas, cuándo se activan y si se consumen o recargan.
 - Reglas de colocación de obstáculos y su efecto sobre el recorrido de los mobs.
 - Si otras armas futuras tendrán patrones de visión diferentes.
@@ -211,7 +211,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Las baterías almacenan maná y se integran en la red para cargar o suministrar energía.
 - Las máquinas consumen maná para funcionar.
 - El combate de las armas es automático y depende de sus rangos de visión.
-- Cada ballesta tiene orientación fija elegida al colocarla y un corredor de visión recto hacia delante; detecta y ataca automáticamente a mobs dentro de ese corredor y alcance, y deja de disparar si salen de la zona o son eliminados.
+- Cada ballesta tiene orientación fija elegida al colocarla y un corredor de visión recto hacia delante. No gira ni busca otros tiles: mantiene la orientación hasta que el jugador la mueva. Detecta y ataca automáticamente a mobs dentro del corredor y alcance; si hay varios, prioriza al más cercano a la ballesta.
 - Las defensas elegidas son ballestas, trampas y obstáculos.
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
@@ -224,7 +224,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Balance del generador: área, maná por alma y producción.
 - Red de maná: alcance de conexión entre postes, radio de cobertura, almacenamiento de baterías, pérdidas y reglas de distribución.
 - Consumo de maná de máquinas y comportamiento sin energía.
-- Alcance, daño, cadencia, orientación y selección de objetivos de las ballestas.
+- Alcance, ancho del corredor, daño y cadencia de las ballestas.
 - Funcionamiento y balance de trampas y obstáculos.
 - Controles táctiles generales e interfaz para Android, más allá del flujo de construcción ya aprobado.
 - Máquinas, recetas y cadenas de producción.
@@ -247,4 +247,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se define la construcción sobre una cuadrícula uniforme de 1 × 1 metro: elementos básicos de una celda y estructuras grandes con tamaños multibloque definidos en unidades de cuadrícula. |
 | 2026-12-19 | Se aprueba el flujo táctil de construcción: selección desde menú, vista previa translúcida, ajuste automático a la cuadrícula, validación de espacio y visualización de todas las celdas multibloque. |
 | 2026-12-19 | Se define la ballesta con orientación elegida al colocarla y un corredor de visión recto hacia delante; dispara automáticamente mientras el mob esté dentro de su alcance y visión. |
+| 2026-12-19 | Se aprueba que la ballesta priorice al mob más cercano y mantenga su orientación fija hasta que el jugador la mueva. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
