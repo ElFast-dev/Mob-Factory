@@ -21,20 +21,20 @@
 
 | T-16 | Diseñar controles e interfaz táctil. | Se define cómo mover la cámara, seleccionar objetos, construir y gestionar la interfaz en Android. | Por hacer |
 | T-17 | Definir las reglas de trampas y obstáculos. | Se define cómo se activan las trampas, cómo afectan a los mobs los obstáculos y cómo encajan con su recorrido. | Por hacer |
-| T-18 | Definir la vida del Slime pequeño inicial. | Se aprueba el valor de vida del primer enemigo, que servirá como referencia para balancear el daño de las ballestas. | Por hacer |
 
 ## Haciendo
 
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
-| T-13 | Definir el comportamiento de ballestas y armas. | Están aprobados el corredor recto de un tile de ancho, el alcance de 7 tiles, la orientación fija hasta que el jugador mueva la ballesta y la selección automática del mob más cercano dentro del corredor. Falta definir la cadencia; el daño se decidirá después de completar T-18, que establece la vida del Slime pequeño inicial. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
 
 ## Hecho
 
 | ID | Tarea | Resultado |
 |---|---|---|
+| T-13 | Definir el comportamiento de ballestas y armas. | Se aprueba orientación fija, corredor recto de un tile de ancho, alcance de 7 tiles, selección del mob más cercano a la ballesta, 7 puntos de daño por disparo y cadencia de un disparo cada 3 segundos. |
+| T-18 | Definir la vida del Slime pequeño inicial. | Slime pequeño inicial con 35 puntos de vida; necesita 5 impactos de la ballesta aprobada para ser eliminado. |
 | D-01 | Revisar el estado inicial del repositorio y los recursos disponibles. | Repositorio ElFast-dev/Mob-Factory confirmado vacío, rama principal main; no se encontró un motor ni código existente. |
 | D-02 | Crear el documento inicial de visión. | docs/GAME_VISION.md creado y verificado en GitHub. |
 | D-03 | Crear la lista inicial de tareas. | docs/TASKS.md creado y verificado en GitHub. |
