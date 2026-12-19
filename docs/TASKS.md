@@ -27,7 +27,7 @@
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
-| T-13 | Definir el comportamiento de ballestas y armas. | Está aprobado el disparo automático de la ballesta en un corredor recto hacia delante, con orientación elegida al colocarla y ataque mientras el mob permanezca dentro de la visión y alcance. Faltan el alcance y ancho exactos, daño, cadencia y reglas de selección de objetivos. | Haciendo |
+| T-13 | Definir el comportamiento de ballestas y armas. | Están aprobados el corredor recto, la orientación fija hasta que el jugador mueva la ballesta y la selección automática del mob más cercano dentro del corredor. Faltan el alcance y ancho exactos, daño y cadencia. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
 
 ## Hecho
