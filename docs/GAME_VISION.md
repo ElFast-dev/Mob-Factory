@@ -149,9 +149,16 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 - Algunas estructuras grandes utilizan un sistema **multibloque**: su tamaño se define en unidades de cuadrícula y ocupan varias celdas contiguas. Ejemplos de dimensiones posibles: **2 × 2**, **3 × 3** y **2 × 4** celdas.
 - Las fábricas complejas, los puentes y ciertos generadores son ejemplos de estructuras que pueden tener tamaños multibloque definidos.
 - El tamaño de cada estructura será explícito para que el sistema de construcción pueda reservar y validar todas las celdas que ocupa. Las dimensiones finales de cada edificio se definirán en su diseño correspondiente.
-- La cuadrícula no debe estar visible permanentemente durante el juego normal. Se muestra como ayuda visual al construir o colocar objetos, por ejemplo cintas transportadoras.
+- **Flujo de construcción táctil aprobado:**
+  1. El jugador selecciona una construcción desde un menú.
+  2. Aparece sobre la isla una vista previa translúcida de la construcción.
+  3. Al tocar la ubicación deseada, la construcción se ajusta automáticamente a la cuadrícula.
+  4. El juego valida que todas las celdas que ocupará estén disponibles y que haya espacio suficiente.
+  5. Si la ubicación no es válida, la construcción no se puede colocar.
+  6. En estructuras multibloque, la vista previa muestra todas las celdas que ocupará la estructura.
+- La cuadrícula no debe estar visible permanentemente durante el juego normal. Se muestra como ayuda visual durante la construcción o colocación.
 - El juego está pensado para Android, con presentación 2.5D, vista cenital y pixel art.
-- Los controles e interfaz táctil, la orientación de estructuras multibloque y las reglas exactas de colocación todavía están por diseñar.
+- La orientación y rotación de estructuras multibloque, además de reglas específicas de colocación, todavía están por diseñar.
 
 ## 10. Enfoque del primer prototipo
 
@@ -183,6 +190,9 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Presentación 2.5D, vista cenital y pixel art.
 - Cuadrícula uniforme de celdas base de 1 × 1 metro, visible al construir o colocar elementos.
 - La mayoría de los elementos básicos ocupan una celda; ciertas estructuras grandes usan tamaños multibloque definidos en unidades de cuadrícula, por ejemplo 2 × 2, 3 × 3 o 2 × 4 celdas.
+- El jugador selecciona una construcción desde un menú y obtiene una vista previa translúcida sobre la isla. Al tocar el lugar deseado, la pieza se ajusta automáticamente a la cuadrícula.
+- El sistema valida el espacio y todas las celdas que ocupará la construcción. Si la ubicación no es válida o no hay espacio suficiente, no permite colocarla.
+- La vista previa de una estructura multibloque muestra claramente todas las celdas que ocupará.
 - Mundo compuesto por islas flotantes.
 - La isla inicial tiene un spawn de mobs y un portal en esquinas distintas.
 - Los mobs intentan llegar al portal; cada entrada daña su vida y llegar a cero derrota al jugador.
@@ -213,7 +223,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Consumo de maná de máquinas y comportamiento sin energía.
 - Alcance, daño, cadencia, orientación y selección de objetivos de las ballestas.
 - Funcionamiento y balance de trampas y obstáculos.
-- Controles táctiles e interfaz para Android.
+- Controles táctiles generales e interfaz para Android, más allá del flujo de construcción ya aprobado.
 - Máquinas, recetas y cadenas de producción.
 - Inventario y reglas de transferencia de objetos.
 - Dimensiones específicas de cada estructura multibloque, orientación, rotación y reglas de colocación/validación de celdas.
@@ -232,4 +242,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se aprueba el combate automático por rangos de visión; las ballestas disparan en línea recta y mantienen el ataque mientras el mob siga a la vista. |
 | 2026-12-19 | Se aprueba la distribución de maná combinada: postes conectados entre sí y con un radio de cobertura para alimentar máquinas cercanas. |
 | 2026-12-19 | Se define la construcción sobre una cuadrícula uniforme de 1 × 1 metro: elementos básicos de una celda y estructuras grandes con tamaños multibloque definidos en unidades de cuadrícula. |
+| 2026-12-19 | Se aprueba el flujo táctil de construcción: selección desde menú, vista previa translúcida, ajuste automático a la cuadrícula, validación de espacio y visualización de todas las celdas multibloque. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
