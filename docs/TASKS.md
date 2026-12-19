@@ -16,7 +16,7 @@
 | T-10 | Definir las reglas de daño y derrota del portal. | Se deciden la vida inicial del portal, el daño por mob y el comportamiento exacto al llegar a cero. | Por hacer |
 | T-11 | Definir el primer flujo de producción. | Se documenta un recurso inicial, una receta sencilla, el consumo de maná y cómo una máquina fabrica un objeto vendible para probar la venta automática. | Por hacer |
 | T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las primeras islas, sin mostrar las que siguen bloqueadas. | Por hacer |
-| T-13 | Definir el comportamiento de ballestas y armas. | Se especifica detección automática por rango de visión, disparo en línea recta de la ballesta, alcance en tiles y condición para iniciar y detener el ataque. | Por hacer |
+
 | T-14 | Diseñar el sistema de energía de maná. | Se especifica generación de maná al absorber almas dentro del área de un generador, conexión entre postes, radio de cobertura para alimentar máquinas, integración de baterías y consumo de dispositivos. | Por hacer |
 
 | T-16 | Diseñar controles e interfaz táctil. | Se define cómo mover la cámara, seleccionar objetos, construir y gestionar la interfaz en Android. | Por hacer |
@@ -27,6 +27,7 @@
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
+| T-13 | Definir el comportamiento de ballestas y armas. | Está aprobado el disparo automático de la ballesta en un corredor recto hacia delante, con orientación elegida al colocarla y ataque mientras el mob permanezca dentro de la visión y alcance. Faltan el alcance y ancho exactos, daño, cadencia y reglas de selección de objetivos. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
 
 ## Hecho
