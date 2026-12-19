@@ -129,8 +129,11 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 - Las armas tienen un rango o área de visión.
 - Cuando un mob entra en la visión de un arma, esta comienza a disparar automáticamente.
 - El arma continúa atacando mientras el objetivo permanezca dentro de su visión; deja de disparar si el mob sale de ella o es eliminado.
-- Las ballestas disparan en línea recta y tienen un alcance expresado en tiles.
-- El alcance exacto de las ballestas y la geometría final de su cono/línea de visión quedan pendientes de definir.
+- Cada ballesta tiene una **orientación fija que se elige al colocarla**.
+- La ballesta vigila un **corredor de visión recto hacia delante**, en la dirección elegida, con un alcance expresado en tiles.
+- Cuando un mob entra en ese corredor y está dentro del alcance, la ballesta lo detecta y dispara automáticamente.
+- La ballesta continúa atacando mientras el mob permanezca dentro del corredor y del alcance; deja de disparar cuando el mob sale de la zona de visión o es eliminado.
+- El alcance exacto, el ancho del corredor, el daño, la cadencia y las reglas de selección de objetivos todavía están pendientes de definir.
 
 ### Pendiente de diseño
 
@@ -208,7 +211,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Las baterías almacenan maná y se integran en la red para cargar o suministrar energía.
 - Las máquinas consumen maná para funcionar.
 - El combate de las armas es automático y depende de sus rangos de visión.
-- Las ballestas disparan en línea recta durante un alcance medido en tiles, y atacan mientras el mob permanezca a la vista.
+- Cada ballesta tiene orientación fija elegida al colocarla y un corredor de visión recto hacia delante; detecta y ataca automáticamente a mobs dentro de ese corredor y alcance, y deja de disparar si salen de la zona o son eliminados.
 - Las defensas elegidas son ballestas, trampas y obstáculos.
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
@@ -243,4 +246,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se aprueba la distribución de maná combinada: postes conectados entre sí y con un radio de cobertura para alimentar máquinas cercanas. |
 | 2026-12-19 | Se define la construcción sobre una cuadrícula uniforme de 1 × 1 metro: elementos básicos de una celda y estructuras grandes con tamaños multibloque definidos en unidades de cuadrícula. |
 | 2026-12-19 | Se aprueba el flujo táctil de construcción: selección desde menú, vista previa translúcida, ajuste automático a la cuadrícula, validación de espacio y visualización de todas las celdas multibloque. |
+| 2026-12-19 | Se define la ballesta con orientación elegida al colocarla y un corredor de visión recto hacia delante; dispara automáticamente mientras el mob esté dentro de su alcance y visión. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
