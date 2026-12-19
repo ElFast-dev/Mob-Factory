@@ -8,22 +8,25 @@
 
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
-| T-02 | Definir el formato del juego. | Quedan decididos perspectiva, plataforma objetivo y controles principales. | Por hacer |
-| T-04 | Seleccionar el motor y la tecnología. | Se aprueba una opción adecuada a la experiencia y plataforma; un proyecto vacío abre y ejecuta correctamente. | Por hacer |
-| T-05 | Diseñar el primer prototipo. | Hay una escena objetivo, controles, mecánica central y criterios de aceptación verificables. | Por hacer |
+| T-04 | Seleccionar el motor y la tecnología. | Se aprueba una opción adecuada para Android, 2.5D cenital y pixel art; un proyecto vacío abre y ejecuta correctamente. | Por hacer |
+| T-05 | Diseñar el primer prototipo. | Hay una escena objetivo, controles táctiles, mecánicas centrales y criterios de aceptación verificables. | Por hacer |
 | T-06 | Preparar la estructura base del proyecto. | El repositorio contiene una estructura mínima documentada y los archivos necesarios para abrir el proyecto en el motor elegido. | Por hacer |
 | T-07 | Implementar el primer prototipo jugable. | El jugador puede completar y repetir el bucle principal, y se cumplen los criterios aprobados en T-05. | Por hacer |
-| T-08 | Realizar la primera prueba personal. | El director puede ejecutar el prototipo, probar los controles y registrar observaciones y errores reproducibles. | Por hacer |
-| T-09 | Definir el sistema de defensa contra mobs. | Quedan aprobados los medios de defensa iniciales y se describe cómo detienen o eliminan mobs antes de que entren al portal. | Por hacer |
+| T-08 | Realizar la primera prueba personal. | El director puede ejecutar el prototipo en Android, probar los controles y registrar observaciones y errores reproducibles. | Por hacer |
 | T-10 | Definir las reglas de daño y derrota del portal. | Se deciden la vida inicial del portal, el daño por mob y el comportamiento exacto al llegar a cero. | Por hacer |
-| T-11 | Definir el primer flujo de producción. | Se documenta un recurso inicial, una receta sencilla y cómo una máquina fabrica un objeto vendible para probar la venta automática. | Por hacer |
+| T-11 | Definir el primer flujo de producción. | Se documenta un recurso inicial, una receta sencilla, el consumo de maná y cómo una máquina fabrica un objeto vendible para probar la venta automática. | Por hacer |
 | T-12 | Diseñar la expansión de islas. | Se define cómo se compran, aparecen y conectan las primeras islas, sin mostrar las que siguen bloqueadas. | Por hacer |
+| T-13 | Diseñar las reglas de ballestas, trampas y obstáculos. | Se define cómo funciona cada defensa, cómo interactúa con los mobs y sus reglas principales de colocación. | Por hacer |
+| T-14 | Diseñar el sistema de energía de maná. | Se define cómo se obtiene, almacena, distribuye y consume el maná, y qué sucede cuando falta energía. | Por hacer |
+| T-15 | Definir las reglas de construcción por tiles. | Se documenta la ocupación de celdas, rotación y colocación, y la cuadrícula de 1 × 1 m aparece solo al construir. | Por hacer |
+| T-16 | Diseñar controles e interfaz táctil. | Se define cómo mover la cámara, seleccionar objetos, construir y gestionar la interfaz en Android. | Por hacer |
 
 ## Haciendo
 
 | ID | Tarea | Criterio de aceptación | Estado |
 |---|---|---|---|
-| T-03 | Cerrar el bucle principal de juego. | Queda documentada y aprobada la secuencia completa desde el spawn, defensa y drop hasta la logística, producción, venta y expansión. La decisión sobre cómo defender la isla sigue pendiente. | Haciendo |
+| T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles. | Haciendo |
+| T-03 | Cerrar el bucle principal de juego. | Queda documentada y aprobada la secuencia desde el spawn, defensa y drop hasta logística, fabricación con maná, venta y expansión. Faltan detalles de balance y operación de cada sistema. | Haciendo |
 
 ## Hecho
 
@@ -32,7 +35,8 @@
 | D-01 | Revisar el estado inicial del repositorio y los recursos disponibles. | Repositorio ElFast-dev/Mob-Factory confirmado vacío, rama principal main; no se encontró un motor ni código existente. |
 | D-02 | Crear el documento inicial de visión. | docs/GAME_VISION.md creado y verificado en GitHub. |
 | D-03 | Crear la lista inicial de tareas. | docs/TASKS.md creado y verificado en GitHub. |
-| T-01 | Definir la experiencia principal del jugador. | Visión inicial definida: juego personal de automatización + tower defense en islas flotantes, con portal, mobs, logística de ítems, fabricación, venta y expansión. |
+| T-01 | Definir la experiencia principal del jugador. | Visión definida: automatización + tower defense en islas flotantes, con portal, mobs, logística de ítems, fabricación, venta y expansión. |
+| T-09 | Elegir las familias principales de defensa. | El director aprobó ballestas, trampas y obstáculos como los tres tipos de defensa del juego. |
 
 ## Reglas de mantenimiento
 
