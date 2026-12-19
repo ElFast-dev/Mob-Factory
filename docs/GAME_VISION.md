@@ -32,6 +32,7 @@ Crear un videojuego exclusivamente para uso personal, priorizando la experiencia
 - Las plataformas tienen un espacio intencionalmente reducido: deben permitir ubicar el spawn, el portal y espacio limitado para un pequeño laberinto defensivo o una línea básica de ensambladores. La distribución exige optimizar cada tile.
 - La expansión no utiliza un único mapa gigante y continuo: las islas desbloqueables se conectan mediante puentes y permiten separar las zonas de combate y de producción.
 - La primera isla contiene un **portal** y un **punto de aparición de mobs**, colocados en esquinas distintas: uno en una esquina superior y el otro en una esquina inferior.
+- El primer enemigo del juego será un **Slime pequeño**.
 - Los mobs aparecen en su punto de spawn e intentan llegar al portal.
 - Las islas que todavía no se han comprado permanecen ocultas.
 - Al comprar una isla, esta aparece y queda conectada mediante un puente con las islas vecinas.
@@ -168,7 +169,7 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 
 ## 10. Enfoque del primer prototipo
 
-Recomendación: empezar con **una única isla de slime** y validar los sistemas esenciales en iteraciones pequeñas.
+Recomendación: empezar con **una única isla de slime** y validar los sistemas esenciales en iteraciones pequeñas. El enemigo inicial será un **Slime pequeño**; sus estadísticas, incluida su vida, deben definirse antes de balancear el daño de las ballestas.
 
 El primer prototipo debería permitir:
 1. Ver aparecer un slime en el spawn y avanzar hacia el portal.
@@ -219,6 +220,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
 - Las islas pueden tener diferentes tipos de mobs o compartirlos.
+- El primer enemigo del juego será un Slime pequeño; su valor de vida todavía está pendiente de definir.
 - Cada isla tiene dimensiones de 16 × 16 tiles (16 × 16 metros); su espacio reducido obliga a optimizar la distribución de defensas y producción. Las islas conectadas por puentes permiten organizar zonas de combate y de producción separadas.
 
 ### Pendientes
@@ -228,7 +230,8 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Balance del generador: área, maná por alma y producción.
 - Red de maná: alcance de conexión entre postes, radio de cobertura, almacenamiento de baterías, pérdidas y reglas de distribución.
 - Consumo de maná de máquinas y comportamiento sin energía.
-- Daño y cadencia de las ballestas.
+- Vida del Slime pequeño inicial.
+- Daño y cadencia de las ballestas; el daño se decidirá después de establecer la vida del Slime pequeño inicial.
 - Funcionamiento y balance de trampas y obstáculos.
 - Controles táctiles generales e interfaz para Android, más allá del flujo de construcción ya aprobado.
 - Máquinas, recetas y cadenas de producción.
@@ -256,3 +259,4 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se aprueba que el corredor de visión de cada ballesta tenga exactamente un tile de ancho; solo detecta mobs dentro de esa línea. |
 | 2026-12-19 | Se define que cada isla mida 16 × 16 tiles (16 × 16 metros), con espacio intencionalmente limitado y expansión mediante puentes para separar zonas de combate y producción. |
 | 2026-12-19 | Se aprueba un alcance máximo de 7 tiles hacia delante para cada ballesta. |
+| 2026-12-19 | Se define que el primer enemigo será un Slime pequeño; su vida queda pendiente y servirá como referencia para balancear el daño de las ballestas. |
