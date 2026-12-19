@@ -8,7 +8,7 @@
 - **Nombre de trabajo:** Mob Factory.
 - **Concepto:** juego personal que combina automatización de fábricas y tower defense.
 - **Ambientación:** fantasía medieval con magia y maná.
-- **Fantasía principal:** construir y automatizar una red de islas flotantes, defender sus portales de oleadas de criaturas y aprovechar los recursos que dejan para producir y vender artículos.
+- **Fantasía principal:** construir y automatizar una red de islas flotantes, defender sus portales de oleadas de criaturas y aprovechar los recursos y almas que dejan para producir artículos.
 - **Plataforma objetivo:** Android.
 - **Presentación:** 2.5D, vista cenital y pixel art.
 - **Construcción:** mundo organizado en tiles de 1 × 1 metro. La cuadrícula no permanece visible todo el tiempo; se muestra al construir o colocar elementos, por ejemplo cintas transportadoras.
@@ -38,15 +38,17 @@ Crear un videojuego exclusivamente para uso personal, priorizando la experiencia
 
 1. Los mobs aparecen en el spawn de una isla y avanzan hacia el portal.
 2. El jugador coloca **ballestas, trampas y obstáculos** para defender la isla y evitar que los mobs alcancen el portal.
-3. Cuando un mob es eliminado, suelta un tipo de ítem. La cantidad exacta y las variaciones de drops quedan pendientes.
-4. El jugador puede utilizar cintas transportadoras para llevar los ítems hasta el portal.
-5. Cuando un objeto llega al portal, su comportamiento depende de su categoría:
+3. El combate de las armas es automático: detectan mobs dentro de su rango de visión y disparan sin que el jugador tenga que apuntar manualmente. Siguen atacando mientras el mob permanezca dentro de su visión y dejan de hacerlo cuando sale de ella o es eliminado.
+4. Cuando un mob es eliminado, suelta un tipo de ítem. Además, su alma puede ser absorbida por un generador de maná si la eliminación ocurre dentro de su área de efecto.
+5. El jugador utiliza cintas transportadoras para llevar los ítems hasta el portal.
+6. Cuando un objeto llega al portal, su comportamiento depende de su categoría:
    - Los objetos **no vendibles** se envían al inventario.
    - Los objetos **vendibles** se venden automáticamente y generan dinero.
-6. El maná alimenta las máquinas que fabrican objetos y funciona como una forma de energía para la automatización.
-7. El dinero obtenido permite comprar nuevas islas, ampliar la red y acceder a otros tipos de mobs y recursos.
+7. Los generadores convierten las almas absorbidas en maná. El maná se distribuye como una red de energía mediante postes y puede almacenarse en baterías.
+8. Las máquinas consumen maná para funcionar y fabricar objetos.
+9. El dinero obtenido permite comprar nuevas islas, ampliar la red y acceder a otros tipos de mobs y recursos.
 
-El portal tiene, por tanto, dos funciones distintas: es el destino que los mobs intentan alcanzar y también el punto de entrega de los objetos transportados.
+El portal tiene dos funciones distintas: es el destino que los mobs intentan alcanzar y también el punto de entrega de los objetos transportados.
 
 ## 5. Portal y condición de derrota
 
@@ -64,7 +66,9 @@ Hay dos categorías de objetos:
 Ejemplos:
 - Ítems que sueltan los mobs.
 - Cintas transportadoras.
-- Muros.
+- Muros y otros obstáculos.
+- Ballestas, trampas y otros elementos de defensa.
+- Postes, generadores y baterías de maná.
 - Otros elementos de construcción y automatización.
 
 Reglas:
@@ -90,58 +94,73 @@ Reglas:
 - Se utiliza para comprar nuevas islas.
 - Las islas compradas aparecen conectadas por puentes; las no compradas permanecen ocultas.
 
-## 7. Maná y automatización
+## 7. Maná y red de energía
 
-### Definido
-- El maná es una forma de energía del juego.
-- Se utiliza para hacer funcionar máquinas, por ejemplo las que fabrican objetos.
-- Las cintas transportadoras permiten mover objetos hacia el portal.
-- La automatización de la isla puede fabricar objetos no vendibles y objetos vendibles; los vendibles solo se fabrican en la isla.
+El maná funciona como la electricidad en la vida real: es la energía que alimenta las máquinas y otros dispositivos de la isla.
+
+### Generación mediante almas
+
+- Los mobs eliminados pueden dejar un alma además del ítem que sueltan.
+- El **generador de maná** tiene un área de efecto.
+- Si un mob es eliminado dentro del área del generador, este absorbe su alma y la convierte en maná.
+- El generador produce maná a partir de las almas absorbidas.
+- El radio exacto del área de efecto, la cantidad de maná por alma y el tratamiento de varias almas quedan pendientes de balance.
+
+### Distribución y almacenamiento
+
+- Los **postes de maná** permiten distribuir/transmitir maná a través de la isla, de forma análoga a una red eléctrica.
+- Las **baterías de maná** almacenan energía para utilizarla después.
+- Las máquinas y otros dispositivos que necesiten energía deben recibir maná para funcionar.
+- La topología de conexión, alcance de los postes, capacidad de baterías, pérdidas y reglas de prioridad todavía están pendientes.
+
+### Consumo
+
+- Las máquinas de fabricación utilizan maná como energía.
+- El consumo por segundo o por ciclo, y el comportamiento de una máquina sin suministro, todavía están por definir.
+
+## 8. Defensa y combate automático
+
+### Reglas aprobadas
+
+- Las defensas aprobadas son **ballestas, trampas y obstáculos**.
+- El combate de las armas es automático; el jugador construye y posiciona las defensas, pero no necesita apuntar manualmente a cada mob.
+- Las armas tienen un rango o área de visión.
+- Cuando un mob entra en la visión de un arma, esta comienza a disparar automáticamente.
+- El arma continúa atacando mientras el objetivo permanezca dentro de su visión; deja de disparar si el mob sale de ella o es eliminado.
+- Las ballestas disparan en línea recta y tienen un alcance expresado en tiles.
+- El alcance exacto de las ballestas y la geometría final de su cono/línea de visión quedan pendientes de definir.
 
 ### Pendiente de diseño
-- Cómo se obtiene o genera el maná.
-- Si el maná se almacena, y cómo se distribuye a las máquinas.
-- Si las máquinas consumen maná continuamente, por ciclo o de otra forma.
-- Qué ocurre cuando una máquina se queda sin maná.
-- Máquinas, recetas, velocidades y reglas de distribución de objetos.
 
-## 8. Defensa y construcción por tiles
-
-### Definido
-- Las defensas aprobadas para el juego son **ballestas, trampas y obstáculos**.
-- Las construcciones se colocan sobre una cuadrícula lógica de tiles de **1 × 1 metro**.
-- La cuadrícula no debe estar visible permanentemente durante el juego normal. Se muestra como ayuda visual al construir o colocar objetos, por ejemplo una cinta transportadora.
-
-### Pendiente de diseño
-- Si las ballestas disparan automáticamente, requieren apuntado manual u otra forma de activación.
-- Alcance, daño, cadencia, munición y coste de las ballestas.
-- Tipos y efectos de las trampas.
+- Si las ballestas pueden rotarse al colocarlas y cómo se determina su dirección de disparo.
+- Alcance exacto, daño, cadencia, proyectiles y posibles prioridades de objetivo.
+- Si las ballestas disparan a cualquier mob en su línea de visión o siguen una regla de selección concreta.
+- Cómo funcionan las trampas, cuándo se activan y si se consumen o recargan.
 - Reglas de colocación de obstáculos y su efecto sobre el recorrido de los mobs.
-- Si todas las construcciones ocupan un tile o pueden usar varias celdas.
-- Reglas de rotación, validación y vista previa al colocar construcciones con controles táctiles.
+- Si otras armas futuras tendrán patrones de visión diferentes.
+- Reglas de ocupación de tiles, rotación, validación y vista previa de construcción.
 
-## 9. Presentación y plataforma
+## 9. Construcción por tiles y presentación
 
-- **Plataforma objetivo:** Android.
-- **Estilo visual:** pixel art.
-- **Dimensión visual:** 2.5D.
-- **Cámara:** vista cenital.
-- **Escala de construcción:** cada tile representa 1 × 1 metro.
-- **Visualización de la cuadrícula:** aparece durante la construcción o colocación, no como una superposición permanente.
-- **Interfaz y controles táctiles:** pendientes de diseñar.
+- Las construcciones se colocan sobre una cuadrícula lógica de tiles de **1 × 1 metro**.
+- La cuadrícula no debe estar visible permanentemente durante el juego normal. Se muestra como ayuda visual al construir o colocar objetos, por ejemplo cintas transportadoras.
+- El juego está pensado para Android, con presentación 2.5D, vista cenital y pixel art.
+- Los controles e interfaz táctil todavía están por diseñar.
 
 ## 10. Enfoque del primer prototipo
 
-Recomendación: empezar con **una única isla de slime** y validar el ciclo esencial antes de crear expansión y variedad de contenido.
+Recomendación: empezar con **una única isla de slime** y validar los sistemas esenciales en iteraciones pequeñas.
 
-El prototipo inicial debería permitir:
+El primer prototipo debería permitir:
 1. Ver aparecer un slime en el spawn y avanzar hacia el portal.
-2. Construir y probar una ballesta, una trampa y un obstáculo, implementándolos progresivamente si hace falta.
-3. Verificar que el portal pierde vida si el slime consigue entrar y que llegar a cero causa la derrota.
-4. Recoger el objeto que deja el slime y transportarlo con una cinta hasta el portal.
-5. Comprobar que el objeto no vendible entra al inventario.
-6. Probar una máquina que consuma maná para fabricar un producto; el comportamiento exacto se diseñará antes de implementarla.
-7. Mostrar la cuadrícula de 1 × 1 metro durante la colocación de construcciones.
+2. Colocar una ballesta en la cuadrícula y comprobar su combate automático: detectar un mob dentro de su línea/rango de visión, disparar en línea recta y dejar de atacar cuando el mob sale del rango o es eliminado.
+3. Comprobar que una trampa y un obstáculo interactúan con los mobs según sus reglas, una vez diseñadas.
+4. Verificar que el portal pierde vida si el slime consigue entrar y que llegar a cero causa la derrota.
+5. Eliminar un slime dentro del área de efecto de un generador y comprobar que este absorbe su alma y genera maná.
+6. Distribuir ese maná mediante un poste y almacenarlo en una batería.
+7. Usar el maná para alimentar una máquina sencilla.
+8. Recoger el objeto que deja el slime y transportarlo con una cinta hasta el portal.
+9. Comprobar que el objeto no vendible entra al inventario.
 
 En una iteración posterior se añadirá un producto vendible y se comprobará que el portal lo vende automáticamente. La compra y aparición de nuevas islas se deja para después de validar el ciclo básico.
 
@@ -150,10 +169,11 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 ## 11. Decisiones aprobadas y pendientes
 
 ### Aprobadas
+
 - Juego personal, sin objetivos comerciales.
-- Combinación de automatización y tower defense.
-- Ambientación de fantasía medieval con maná.
-- Plataforma objetivo Android.
+- Automatización + tower defense.
+- Ambientación de fantasía medieval con magia y maná.
+- Plataforma Android.
 - Presentación 2.5D, vista cenital y pixel art.
 - Cuadrícula lógica de tiles de 1 × 1 metro, visible al construir o colocar elementos.
 - Mundo compuesto por islas flotantes.
@@ -164,18 +184,27 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - El portal envía objetos no vendibles al inventario y vende automáticamente los vendibles.
 - Los objetos no vendibles pueden fabricarse manualmente o con automatización en la isla.
 - Los objetos vendibles solo se fabrican en la isla, no manualmente.
-- El maná funciona como energía para las máquinas de producción.
+- El maná es la energía del juego, equivalente a la electricidad en la vida real.
+- Un generador absorbe las almas de mobs eliminados dentro de su área de efecto y las convierte en maná.
+- Los postes distribuyen/transmiten maná y las baterías lo almacenan.
+- Las máquinas consumen maná para funcionar.
+- El combate de las armas es automático y depende de sus rangos de visión.
+- Las ballestas disparan en línea recta durante un alcance medido en tiles, y atacan mientras el mob permanezca a la vista.
+- Las defensas elegidas son ballestas, trampas y obstáculos.
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
 - Las islas pueden tener diferentes tipos de mobs o compartirlos.
-- Las defensas elegidas son **ballestas, trampas y obstáculos**.
 
 ### Pendientes
-- Funcionamiento, alcance, daño y equilibrio de ballestas, trampas y obstáculos.
-- Obtención, almacenamiento, distribución y consumo del maná.
-- Controles táctiles e interfaz para Android.
+
 - Valores de vida del portal y daño de los mobs.
 - Cantidades y reglas exactas de drops.
+- Balance del generador: área, maná por alma y producción.
+- Red de maná: alcance y conexión de postes, almacenamiento de baterías y reglas de distribución.
+- Consumo de maná de máquinas y comportamiento sin energía.
+- Alcance, daño, cadencia, orientación y selección de objetivos de las ballestas.
+- Funcionamiento y balance de trampas y obstáculos.
+- Controles táctiles e interfaz para Android.
 - Máquinas, recetas y cadenas de producción.
 - Inventario y reglas de transferencia de objetos.
 - Reglas completas de construcción y ocupación de tiles.
@@ -190,3 +219,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se incorpora la visión de automatización + tower defense, las islas flotantes, el portal, los mobs, las categorías de objetos, la economía y la expansión. |
 | 2026-12-19 | Se aprueban ballestas, trampas y obstáculos como defensas. |
 | 2026-12-19 | Se define fantasía medieval con maná, Android, 2.5D cenital, pixel art y tiles de 1 × 1 metro visibles durante la construcción. |
+| 2026-12-19 | Se define el maná como red de energía: almas de mobs eliminados convertidas por generadores dentro de su área de efecto, distribución con postes y almacenamiento con baterías. |
+| 2026-12-19 | Se aprueba el combate automático por rangos de visión; las ballestas disparan en línea recta y mantienen el ataque mientras el mob siga a la vista. |
