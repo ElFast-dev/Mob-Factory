@@ -134,15 +134,15 @@ El maná funciona como la electricidad en la vida real: es la energía que alime
 - El arma continúa atacando mientras el objetivo permanezca dentro de su visión; deja de disparar si el mob sale de ella o es eliminado.
 - Cada ballesta tiene una **orientación fija que se elige al colocarla**.
 - Una vez colocada, la ballesta no gira, no cambia automáticamente de dirección ni busca otros tiles: mantiene su orientación y corredor de visión hasta que el jugador la mueva o la vuelva a colocar.
-- La ballesta vigila un **corredor de visión recto de exactamente un tile de ancho** hacia delante, en la dirección elegida, con un alcance expresado en tiles.
+- La ballesta vigila un **corredor de visión recto de exactamente un tile de ancho** hacia delante, en la dirección elegida, con un **alcance máximo de 7 tiles**.
 - Cuando un mob entra en ese corredor y está dentro del alcance, la ballesta lo detecta y dispara automáticamente.
 - La ballesta continúa atacando mientras el mob permanezca dentro del corredor y del alcance; deja de disparar cuando el mob sale de la zona de visión o es eliminado.
 - Si hay varios mobs dentro del corredor y alcance, la ballesta selecciona como objetivo al **mob más cercano a la propia ballesta**.
-- El alcance exacto, el daño y la cadencia todavía están pendientes de definir.
+- El daño y la cadencia todavía están pendientes de definir.
 
 ### Pendiente de diseño
 
-- Alcance exacto, daño, cadencia y comportamiento de los proyectiles.
+- Daño, cadencia y comportamiento de los proyectiles.
 - Cómo funcionan las trampas, cuándo se activan y si se consumen o recargan.
 - Reglas de colocación de obstáculos y su efecto sobre el recorrido de los mobs.
 - Si otras armas futuras tendrán patrones de visión diferentes.
@@ -172,7 +172,7 @@ Recomendación: empezar con **una única isla de slime** y validar los sistemas 
 
 El primer prototipo debería permitir:
 1. Ver aparecer un slime en el spawn y avanzar hacia el portal.
-2. Colocar una ballesta en la cuadrícula y comprobar su combate automático: detectar un mob dentro de su línea/rango de visión, disparar en línea recta y dejar de atacar cuando el mob sale del rango o es eliminado.
+2. Colocar una ballesta en la cuadrícula y comprobar su combate automático: detectar mobs en un corredor de un tile de ancho y hasta 7 tiles hacia delante, disparar en línea recta y dejar de atacar cuando el mob sale del rango o es eliminado.
 3. Comprobar que una trampa y un obstáculo interactúan con los mobs según sus reglas, una vez diseñadas.
 4. Verificar que el portal pierde vida si el slime consigue entrar y que llegar a cero causa la derrota.
 5. Eliminar un slime dentro del área de efecto de un generador y comprobar que este absorbe su alma y genera maná.
@@ -214,7 +214,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Las baterías almacenan maná y se integran en la red para cargar o suministrar energía.
 - Las máquinas consumen maná para funcionar.
 - El combate de las armas es automático y depende de sus rangos de visión.
-- Cada ballesta tiene orientación fija elegida al colocarla y un corredor de visión recto de exactamente un tile de ancho hacia delante. No gira ni busca otros tiles: mantiene la orientación hasta que el jugador la mueva. Detecta y ataca automáticamente a mobs dentro del corredor y alcance; si hay varios, prioriza al más cercano a la ballesta.
+- Cada ballesta tiene orientación fija elegida al colocarla y un corredor de visión recto de exactamente un tile de ancho hacia delante, con un alcance máximo de 7 tiles. No gira ni busca otros tiles: mantiene la orientación hasta que el jugador la mueva. Detecta y ataca automáticamente a mobs dentro del corredor y alcance; si hay varios, prioriza al más cercano a la ballesta.
 - Las defensas elegidas son ballestas, trampas y obstáculos.
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
@@ -228,7 +228,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - Balance del generador: área, maná por alma y producción.
 - Red de maná: alcance de conexión entre postes, radio de cobertura, almacenamiento de baterías, pérdidas y reglas de distribución.
 - Consumo de maná de máquinas y comportamiento sin energía.
-- Alcance, daño y cadencia de las ballestas.
+- Daño y cadencia de las ballestas.
 - Funcionamiento y balance de trampas y obstáculos.
 - Controles táctiles generales e interfaz para Android, más allá del flujo de construcción ya aprobado.
 - Máquinas, recetas y cadenas de producción.
@@ -255,3 +255,4 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
 | 2026-12-19 | Se aprueba que el corredor de visión de cada ballesta tenga exactamente un tile de ancho; solo detecta mobs dentro de esa línea. |
 | 2026-12-19 | Se define que cada isla mida 16 × 16 tiles (16 × 16 metros), con espacio intencionalmente limitado y expansión mediante puentes para separar zonas de combate y producción. |
+| 2026-12-19 | Se aprueba un alcance máximo de 7 tiles hacia delante para cada ballesta. |
