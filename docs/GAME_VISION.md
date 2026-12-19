@@ -225,4 +225,5 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se define fantasía medieval con maná, Android, 2.5D cenital, pixel art y tiles de 1 × 1 metro visibles durante la construcción. |
 | 2026-12-19 | Se define el maná como red de energía: almas de mobs eliminados convertidas por generadores dentro de su área de efecto, distribución con postes y almacenamiento con baterías. |
 | 2026-12-19 | Se aprueba el combate automático por rangos de visión; las ballestas disparan en línea recta y mantienen el ataque mientras el mob siga a la vista. |
+| 2026-12-19 | Se aprueba la distribución de maná combinada: postes conectados entre sí y con un radio de cobertura para alimentar máquinas cercanas. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
