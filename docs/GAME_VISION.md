@@ -28,6 +28,9 @@ Crear un videojuego exclusivamente para uso personal, priorizando la experiencia
 ## 3. Mundo y estructura de las islas
 
 - El mundo está formado por **islas flotantes**.
+- Cada isla mide **16 × 16 tiles** (16 × 16 metros), de acuerdo con la cuadrícula base de 1 × 1 metro.
+- Las plataformas tienen un espacio intencionalmente reducido: deben permitir ubicar el spawn, el portal y espacio limitado para un pequeño laberinto defensivo o una línea básica de ensambladores. La distribución exige optimizar cada tile.
+- La expansión no utiliza un único mapa gigante y continuo: las islas desbloqueables se conectan mediante puentes y permiten separar las zonas de combate y de producción.
 - La primera isla contiene un **portal** y un **punto de aparición de mobs**, colocados en esquinas distintas: uno en una esquina superior y el otro en una esquina inferior.
 - Los mobs aparecen en su punto de spawn e intentan llegar al portal.
 - Las islas que todavía no se han comprado permanecen ocultas.
@@ -216,6 +219,7 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
 - Las islas pueden tener diferentes tipos de mobs o compartirlos.
+- Cada isla tiene dimensiones de 16 × 16 tiles (16 × 16 metros); su espacio reducido obliga a optimizar la distribución de defensas y producción. Las islas conectadas por puentes permiten organizar zonas de combate y de producción separadas.
 
 ### Pendientes
 
@@ -250,3 +254,4 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 | 2026-12-19 | Se aprueba que la ballesta priorice al mob más cercano y mantenga su orientación fija hasta que el jugador la mueva. |
 | 2026-12-19 | Se aprueba la distribución combinada del maná: postes conectados entre sí, con áreas de cobertura para alimentar máquinas cercanas; las baterías se integran en la red. |
 | 2026-12-19 | Se aprueba que el corredor de visión de cada ballesta tenga exactamente un tile de ancho; solo detecta mobs dentro de esa línea. |
+| 2026-12-19 | Se define que cada isla mida 16 × 16 tiles (16 × 16 metros), con espacio intencionalmente limitado y expansión mediante puentes para separar zonas de combate y producción. |
