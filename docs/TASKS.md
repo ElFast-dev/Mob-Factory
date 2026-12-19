@@ -28,6 +28,7 @@
 |---|---|---|---|
 | T-02 | Definir el formato del juego. | Género, ambientación, Android, presentación 2.5D, vista cenital y pixel art están aprobados. Falta concretar controles táctiles generales. | Haciendo |
 | T-15 | Definir las reglas de construcción por tiles. | Están aprobados el tamaño base de 1 × 1 celda, los tamaños multibloque, la selección desde menú, la vista previa translúcida, el ajuste automático a la cuadrícula y la validación de espacio/celdas ocupadas. Falta concretar la orientación/rotación y las reglas específicas de colocación. | Haciendo |
+| T-19 | Definir la navegación del Slime pequeño. | Se define cómo el Slime elige y sigue una ruta desde el spawn hasta el portal y cómo reacciona ante obstáculos. Su velocidad aprobada es de 1 tile cada 2 segundos. | Haciendo |
 
 ## Hecho
 
