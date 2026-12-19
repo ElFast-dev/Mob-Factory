@@ -34,7 +34,7 @@ Crear un videojuego exclusivamente para uso personal, priorizando la experiencia
 ## 4. Bucle principal de juego
 
 1. Los mobs aparecen en el spawn de una isla y avanzan hacia el portal.
-2. El jugador construye defensas y sistemas de automatización para gestionar la isla y evitar que los mobs alcancen el portal. El tipo exacto de defensas está pendiente de definir.
+2. El jugador construye defensas y sistemas de automatización para gestionar la isla y evitar que los mobs alcancen el portal. La defensa combina **torretas, trampas y obstáculos**.
 3. Cuando un mob es eliminado, suelta un tipo de ítem. La cantidad exacta y las variaciones de drops quedan pendientes.
 4. El jugador puede utilizar cintas transportadoras para llevar los ítems hasta el portal.
 5. Cuando un objeto llega al portal, su comportamiento depende de su categoría:
@@ -91,12 +91,17 @@ Reglas:
 ### Definido
 - Las cintas transportadoras permiten mover objetos hacia el portal.
 - La automatización de la isla puede fabricar objetos no vendibles.
+- La defensa de las islas combina tres familias de construcciones:
+  - **Torretas:** estructuras defensivas que atacan a los mobs.
+  - **Trampas:** dispositivos defensivos que afectan a los mobs cuando interactúan con ellas.
+  - **Obstáculos:** construcciones que bloquean o condicionan el avance y el recorrido de los mobs.
 - La isla combinará producción automatizada con defensa frente a mobs.
 
 ### Pendiente de diseño
-- Qué tipos de torres, trampas, muros u otras defensas podrá construir el jugador.
-- Cómo atacan o se detienen los mobs.
-- Si el camino de los mobs es fijo o puede alterarse mediante construcciones.
+- Tipos, costes, alcance, daño y cadencia de las torretas.
+- Tipos y efectos de las trampas.
+- Reglas de colocación de obstáculos y su efecto sobre el recorrido de los mobs.
+- Cómo se determina el camino de los mobs cuando el jugador modifica el terreno con construcciones.
 - Máquinas, recetas, velocidades y reglas de distribución de objetos.
 - Cómo se desbloquean y conectan las islas dentro de la red.
 
@@ -106,7 +111,7 @@ Recomendación: empezar con **una única isla de slime** y validar el ciclo esen
 
 El prototipo inicial debería permitir:
 1. Ver aparecer un slime en el spawn y avanzar hacia el portal.
-2. Comprobar cómo una defensa aprobada por el director detiene o elimina al slime.
+2. Construir y probar al menos una defensa representativa del sistema aprobado: torreta, trampa u obstáculo. Las otras familias se incorporarán al prototipo de defensa en iteraciones pequeñas.
 3. Verificar que el portal pierde vida si el slime consigue entrar y que llegar a cero causa la derrota.
 4. Recoger el objeto que deja el slime y transportarlo con una cinta hasta el portal.
 5. Comprobar que el objeto no vendible entra al inventario.
@@ -131,9 +136,10 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 - El dinero de las ventas sirve para comprar islas.
 - Las islas no compradas permanecen ocultas; al comprarlas aparecen y se conectan mediante puentes.
 - Las islas pueden tener diferentes tipos de mobs o compartirlos.
+- La defensa combina **torretas, trampas y obstáculos**.
 
 ### Pendientes
-- Cómo funciona exactamente la defensa: torres, trampas, armas, muros u otros medios.
+- Características, comportamiento y equilibrio de cada tipo de torreta, trampa y obstáculo.
 - Perspectiva, plataforma y controles.
 - Valores de vida del portal y daño de los mobs.
 - Cantidades y reglas exactas de drops.
@@ -148,3 +154,4 @@ No se desarrollarán todavía muchas islas, numerosas recetas, progresión exten
 |---|---|
 | 2026-12-19 | Creación del documento inicial con los principios del proyecto. |
 | 2026-12-19 | Se incorpora la visión de automatización + tower defense, las islas flotantes, el portal, los mobs, las categorías de objetos, la economía y la expansión. |
+| 2026-12-19 | Se aprueba que la defensa combine torretas, trampas y obstáculos. Se actualizan el bucle principal, el diseño de defensas y los criterios del primer prototipo. |
